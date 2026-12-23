@@ -13,7 +13,7 @@ Do you wish to stop playing now?	Voulez-vous vraiment arrêter de jouer ?	menus/
 QUIT	QUITTER	menus/Main.cpp:209
 Quit	Quitter	menus/Main.cpp:211;menus/Main.cpp:369
 QUIT TO MENU	RETOUR AU MENU	menus/Main.cpp:233
-Really disconnect?	Vraiment se déconnecter ?	menus/Main.cpp:235;menus/ConnectionProgress.cpp:240
+Really disconnect? Êtes-vous sûr de voulour vous déconnecter ?	menus/Main.cpp:235;menus/ConnectionProgress.cpp:240
 Starting a Hazard Course will exit\nany current game, OK to exit?	L'entraînement va quitter\nla partie en cours. Continuer ?	menus/Main.cpp:242
 Console	Console	menus/Main.cpp:316;menus/ConnectionProgress.cpp:223
 Show console	Afficher la console	menus/Main.cpp:316
@@ -26,7 +26,7 @@ Start a new game.	Commencer une nouvelle partie.	menus/Main.cpp:336
 Training Room	Entraînement	menus/Main.cpp:341
 Multiplayer	Multijoueur	menus/Main.cpp:347
 Options	Options	menus/Main.cpp:352;controls/YesNoMessageBox.cpp:325
-Change game settings, configure controls	Modifier les réglages du jeu et les commandes	menus/Main.cpp:352
+Change game settings, configure controls	Modifier les réglages du jeu et les contrôles menus/Main.cpp:352
 Change game	Changer de jeu	menus/Main.cpp:359
 Select a custom game	Choisir un autre jeu	menus/Main.cpp:359
 Previews	Aperçus	menus/Main.cpp:364
@@ -89,7 +89,7 @@ Campaign	Campagne	menus/CryOfFear.cpp:777
 Author	Auteur	menus/CryOfFear.cpp:778
 First map	Première carte	menus/CryOfFear.cpp:779
 %s\n\n%s\n\nFirst map: %s	%s\n\n%s\n\nPremière carte : %s	menus/CryOfFear.cpp:837
-English	English	menus/CryOfFear.cpp:854;menus/AdvancedControls.cpp:145
+English	Anglais	menus/CryOfFear.cpp:854;menus/AdvancedControls.cpp:145
 Dutch	Néerlandais	menus/CryOfFear.cpp:854
 French	Français	menus/CryOfFear.cpp:854
 German	Allemand	menus/CryOfFear.cpp:854
@@ -101,7 +101,7 @@ LANGUAGE	LANGUE	menus/CryOfFear.cpp:988
 Set the subtitle and document language	Définir la langue des sous-titres et des documents	menus/CryOfFear.cpp:997;menus/CryOfFear.cpp:1007
 Close	Fermer	menus/CryOfFear.cpp:1020;menus/CryOfFear.cpp:1139;menus/CryOfFear.cpp:1317;menus/CryOfFear.cpp:1921;menus/Configuration.cpp:93;menus/AdvancedControls.cpp:804;menus/Audio.cpp:185;menus/SaveLoad.cpp:115;menus/ServerBrowser.cpp:1176
 Done	Terminé	menus/CryOfFear.cpp:1028;menus/CryOfFear.cpp:1147;menus/CryOfFear.cpp:1325;menus/Configuration.cpp:114;menus/AdvancedControls.cpp:621;menus/InputDevices.cpp:81;menus/Video.cpp:78;menus/Audio.cpp:185;menus/SaveLoad.cpp:150;menus/ServerBrowser.cpp:1201;menus/ServerInfo.cpp:425;menus/ConnectionWarning.cpp:62
-Cry of Fear: Enhanced	Cry of Fear: Enhanced	menus/CryOfFear.cpp:1052
+Cry of Fear: Enhanced	Cry of Fear : Enhanced	menus/CryOfFear.cpp:1052
 Donate	Faire un don	menus/CryOfFear.cpp:1053
 Soundtrack 1	Bande-son 1	menus/CryOfFear.cpp:1054
 Soundtrack 2	Bande-son 2	menus/CryOfFear.cpp:1055
@@ -113,7 +113,7 @@ TEAM PSYKSKALLAR	TEAM PSYKSKALLAR	menus/CryOfFear.cpp:1217
 Andreas "ruMpel" Rönnberg and James "Minuit" Marchant	Andreas « ruMpel » Rönnberg et James « Minuit » Marchant	menus/CryOfFear.cpp:1218
 Creators of Cry of Fear	Créateurs de Cry of Fear	menus/CryOfFear.cpp:1219
 YouTube	YouTube	menus/CryOfFear.cpp:1221
-CRY OF FEAR: ENHANCED	CRY OF FEAR: ENHANCED	menus/CryOfFear.cpp:1224
+CRY OF FEAR: ENHANCED	CRY OF FEAR : ENHANCED	menus/CryOfFear.cpp:1224
 Community-driven	Un projet communautaire	menus/CryOfFear.cpp:1225
 Project site	Site du projet	menus/CryOfFear.cpp:1227
 CRY OF FEAR SPOLSZCZENIE (POLISH LOCALISATION)	CRY OF FEAR SPOLSZCZENIE (TRADUCTION POLONAISE)	menus/CryOfFear.cpp:1230
@@ -132,17 +132,17 @@ FAMAS with infinite ammo	FAMAS aux munitions infinies	menus/CryOfFear.cpp:1513
 Unidentified flag (line 45)	Drapeau inconnu (ligne 45)	menus/CryOfFear.cpp:1517
 Unidentified flag (line 47)	Drapeau inconnu (ligne 47)	menus/CryOfFear.cpp:1521
 Unidentified flag (line 48)	Drapeau inconnu (ligne 48)	menus/CryOfFear.cpp:1525
-David Leatherhoff suit	Tenue David Leatherhoff	menus/CryOfFear.cpp:1529
+David Leatherhoff suit	Costume David Leatherhoff	menus/CryOfFear.cpp:1529
 ModDB hoodie	Sweat ModDB	menus/CryOfFear.cpp:1533
 Hello Kitty suit	Tenue Hello Kitty	menus/CryOfFear.cpp:1537
-Afraid of Monsters suit	Tenue Afraid of Monsters	menus/CryOfFear.cpp:1541
+Afraid of Monsters suit	Costume Afraid of Monsters	menus/CryOfFear.cpp:1541
 Camouflage hoodie	Sweat camouflage	menus/CryOfFear.cpp:1545
 Half Life Creations hoodie	Sweat Half-Life Creations	menus/CryOfFear.cpp:1549
-Black Metal suit	Tenue Black Metal	menus/CryOfFear.cpp:1553
+Black Metal suit	Costume Black Metal	menus/CryOfFear.cpp:1553
 Team Psykskallar hoodie	Sweat Team Psykskallar	menus/CryOfFear.cpp:1557
-Awesome suit	Tenue Awesome	menus/CryOfFear.cpp:1561
-Sick Simon suit	Tenue Simon malade	menus/CryOfFear.cpp:1565
-AoM Twitcher suit	Tenue AoM Twitcher	menus/CryOfFear.cpp:1569
+Awesome suit	Costume Awesome	menus/CryOfFear.cpp:1561
+Sick Simon suit	Costume Simon malade	menus/CryOfFear.cpp:1565
+AoM Twitcher suit	Costume AoM Twitcher	menus/CryOfFear.cpp:1569
 Custom hoodies	Sweats personnalisés	menus/CryOfFear.cpp:1573
 David Leatherhoff's axe	Hache de David Leatherhoff	menus/CryOfFear.cpp:1577
 Digital camera	Appareil photo numérique	menus/CryOfFear.cpp:1581
@@ -153,15 +153,15 @@ Hidden package	Colis caché	menus/CryOfFear.cpp:1593
 Tied to the secret ending	Lié à la fin secrète	menus/CryOfFear.cpp:1594
 Gasmask (night vision)	Masque à gaz (vision nocturne)	menus/CryOfFear.cpp:1597
 First hint page	Première page d'indices	menus/CryOfFear.cpp:1601
-In-game hint page "How To Unlock Book Pages"	« How To Unlock Book Pages »	menus/CryOfFear.cpp:1602
+In-game hint page "How To Unlock Book Pages"	« Comment débloquer les pages du livre »	menus/CryOfFear.cpp:1602
 Second hint page	Deuxième page d'indices	menus/CryOfFear.cpp:1605
-In-game hint page "Ranking System Explained"	« Ranking System Explained »	menus/CryOfFear.cpp:1606
+In-game hint page "Ranking System Explained"	« Système de rang expliqué »	menus/CryOfFear.cpp:1606
 Third hint page	Troisième page d'indices	menus/CryOfFear.cpp:1609
-In-game hint page "How To Unlock Hoodies"	« How To Unlock Hoodies »	menus/CryOfFear.cpp:1610
+In-game hint page "How To Unlock Hoodies"	« Comment débloquer les sweats »	menus/CryOfFear.cpp:1610
 Fourth hint page	Quatrième page d'indices	menus/CryOfFear.cpp:1613
-In-game hint page "How To Unlock Secret Items"	« How To Unlock Secret Items »	menus/CryOfFear.cpp:1614
+In-game hint page "How To Unlock Secret Items"	« Comment débloquer les objets secrets »	menus/CryOfFear.cpp:1614
 Fifth hint page	Cinquième page d'indices	menus/CryOfFear.cpp:1617
-In-game hint page "How To Unlock Secret Weapons"	« How To Unlock Secret Weapons »	menus/CryOfFear.cpp:1618
+In-game hint page "How To Unlock Secret Weapons"	« Comment débloquer les armes secretes »	menus/CryOfFear.cpp:1618
 Unidentified flag (line 81)	Drapeau inconnu (ligne 81)	menus/CryOfFear.cpp:1621
 Doctor mode	Mode Docteur	menus/CryOfFear.cpp:1625
 Nightmare difficulty	Difficulté Cauchemar	menus/CryOfFear.cpp:1629
@@ -170,8 +170,9 @@ UNLOCKABLES	BONUS	menus/CryOfFear.cpp:1900
 Unlockable	Bonus	menus/CryOfFear.cpp:1902
 How to unlock	Comment le débloquer	menus/CryOfFear.cpp:1903
 Status	État	menus/CryOfFear.cpp:1904
-Status comes from cryoffear/scriptsettings.dat: each flag is one 20-byte line, compared to the two tokens client.dll carries for it. "?" means the file is missing or the line matches neither.	L'état provient de cryoffear/scriptsettings.dat : chaque drapeau est une ligne de 20 octets comparée aux deux valeurs que client.dll connaît pour lui. « ? » signifie que le fichier manque ou que la ligne ne correspond à aucune.	menus/CryOfFear.cpp:1912
-Open original gallery	Ouvrir la galerie d'origine	menus/CryOfFear.cpp:1914
+Status comes from cryoffear/scriptsettings.dat: each flag is one 20-byte line, compared to the two tokens client.dll carries for it. "?" means the file is missing or the line matches neither.	
+L'état provient du fichier cryoffear/scriptsettings.dat : ​​chaque indicateur correspond à une ligne de 20 octets, contrairement aux deux jetons utilisés par client.dll à cet effet. 
+« ? » signifie que le fichier est absent ou que la ligne ne correspond à aucun des deux cas.
 Load the c_unlockables gallery map, the client's own screen	Charger la carte galerie c_unlockables, l'écran d'origine du jeu	menus/CryOfFear.cpp:1917
 GAME OVER	PARTIE TERMINÉE	menus/CryOfFear.cpp:1995
 Game over	Partie terminée	menus/CryOfFear.cpp:2172
@@ -195,12 +196,12 @@ Check for updates	Rechercher des mises à jour	menus/Configuration.cpp:112
 Auto	Auto	menus/AdvancedControls.cpp:77
 Hold	Maintenir	menus/AdvancedControls.cpp:97
 Toggle	Basculer	menus/AdvancedControls.cpp:97
-Nederlands	Nederlands	menus/AdvancedControls.cpp:132
+Nederlands	Néerlandais	menus/AdvancedControls.cpp:132
 Français	Français	menus/AdvancedControls.cpp:132
-Deutsch	Deutsch	menus/AdvancedControls.cpp:132
-Norsk	Norsk	menus/AdvancedControls.cpp:132
-Español	Español	menus/AdvancedControls.cpp:132
-Svenska	Svenska	menus/AdvancedControls.cpp:132
+Deutsch	Almand	menus/AdvancedControls.cpp:132
+Norsk	Norvégien	menus/AdvancedControls.cpp:132
+Español	Espagnol	menus/AdvancedControls.cpp:132
+Svenska	Suédois	menus/AdvancedControls.cpp:132
 %s (subtitles)	%s (sous-titres)	menus/AdvancedControls.cpp:282
 not installed	non installé	menus/AdvancedControls.cpp:298
 GAME	JEU	menus/AdvancedControls.cpp:619
@@ -211,7 +212,7 @@ Reverse mouse up-down axis	Inverser l'axe vertical de la souris	menus/AdvancedCo
 Mouse look	Vue à la souris	menus/AdvancedControls.cpp:635
 Use the mouse to look around	Regarder autour de soi avec la souris	menus/AdvancedControls.cpp:635
 Look spring	Recentrage de la vue	menus/AdvancedControls.cpp:641
-Causes the screen to 'spring' back to looking straight ahead when you move forward	La vue revient droit devant quand vous avancez	menus/AdvancedControls.cpp:641
+Causes the screen to 'spring' back to looking straight ahead when you move forward	Fait en sorte que l’écran « revienne » en position centrée vers l’avant lorsque vous avancez.	menus/AdvancedControls.cpp:641
 Look strafe	Pas de côté à la souris	menus/AdvancedControls.cpp:645
 In combination with your mouse look modifier, causes left-right movements to strafe instead of turn	Avec la touche de vue à la souris, les mouvements gauche-droite font un pas de côté au lieu de tourner	menus/AdvancedControls.cpp:645
 Mouse filter	Filtre de souris	menus/AdvancedControls.cpp:649
@@ -293,7 +294,7 @@ VIDEO OPTIONS	OPTIONS VIDÉO	menus/VideoOptions.cpp:170
 Screen size	Taille de l'écran	menus/VideoOptions.cpp:181
 AUDIO	AUDIO	menus/Audio.cpp:128
 Sound effects volume	Volume des effets	menus/Audio.cpp:130
-MP3 volume *	Volume de la musique *	menus/Audio.cpp:136
+MP3 volume *	Volume MP3 *	menus/Audio.cpp:136
 Menu sounds	Sons du menu	menus/Audio.cpp:145
 Volume of the menu's own button and rollover sounds	Volume des sons de boutons et de survol du menu	menus/Audio.cpp:146
 HEV suit volume	Volume de la combinaison HEV	menus/Audio.cpp:153
@@ -309,7 +310,7 @@ Current	Actuelle	menus/LoadGame.cpp:321
 New saved game	Nouvelle sauvegarde	menus/LoadGame.cpp:322
 New	Nouvelle	menus/LoadGame.cpp:323
 [quick]	[rapide]	menus/LoadGame.cpp:394
-[autosave]	[auto]	menus/LoadGame.cpp:396
+[autosave]	[sauvegarde auto]	menus/LoadGame.cpp:396
 Save	Sauvegarde	menus/LoadGame.cpp:447;menus/LoadGame.cpp:475
 Load	Charger	menus/LoadGame.cpp:452
 Delete	Supprimer	menus/LoadGame.cpp:457
@@ -444,7 +445,7 @@ Pause Save (%s)	Pause (%s)	engine/server/sv_save.c (title of a pause-menu save, 
 DISCONNECT	DÉCONNEXION	menus/Main.cpp:247
 Leave the co-op game and return to the main menu?	Quitter la partie coop et revenir au menu principal ?	menus/Main.cpp:249
 Join a co-op game by address or on the local network	Rejoindre une partie coop par adresse ou en réseau local	menus/Main.cpp:511
-Host a co-op game: story, Manhunt or survival	Héberger une partie coop : histoire, Manhunt ou survie	menus/Main.cpp:516
+Host a co-op game: story, Manhunt or survival	Héberger une partie coop : histoire, Mannhunt ou survie	menus/Main.cpp:516
 Leave the co-op game and return to the main menu	Quitter la partie coop et revenir au menu principal	menus/Main.cpp:681
 Player	Joueur	menus/CoFCoop.cpp:175
 Story co-op	Histoire en coop	menus/CoFCoop.cpp:207
